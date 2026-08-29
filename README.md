@@ -30,7 +30,8 @@ AI 연구실에서 **엣지 디바이스 위의 LLM**과 **의료 영상 딥러�
 | **[bonsai-27b-jetson](https://github.com/duddnr0719/bonsai-27b-jetson)** | 27B 1-bit LLM(PrismML Bonsai)을 Jetson Orin NX 16GB에서 CUDA 가속으로 구동하는 셋업 가이드 + 벤치마크 | `llama.cpp` `CUDA` `Shell` |
 | **[mmtb-task2-tb-cxr](https://github.com/duddnr0719/mmtb-task2-tb-cxr)** | TREAT-MMTB 2026 Task 2 — 흉부 X선 결핵 진단. modality shortcut 누수를 진단하고 결측에 강인한 멀티모달 모델로 재설계 | `PyTorch` `DenseNet121-xrv` `Docker` |
 | **[edge-llm-iot-anomaly](https://github.com/duddnr0719/edge-llm-iot-anomaly)** | GRPO로 튜닝한 Qwen2.5-3B를 Jetson Orin Nano에 올려 실시간 멀티모달 센서 이상 탐지 (MIRU 2026 포스터) | `TRL/GRPO` `Qwen2.5` `Jetson` |
-| **[Study](https://github.com/duddnr0719/Study)** | 학습·사이드 프로젝트 로그 — F1 규정 RAG 챗봇(LangGraph), Spring Boot CRUD API, K8s GPU 배포 프리셋 | `FastAPI` `LangGraph` `Spring` `K8s` |
+| **[f1-project](https://github.com/duddnr0719/f1-project)** | F1 규정·데이터 RAG 챗봇 — FIA 규정 PDF 임베딩 + 실시간 레이스 데이터, LangGraph ReAct 에이전트, SSE 스트리밍 | `FastAPI` `LangGraph` `ChromaDB` |
+| **[Study](https://github.com/duddnr0719/Study)** | 학습·사이드 프로젝트 로그 — Spring Boot CRUD API, K8s GPU 배포 프리셋, arXiv 아카이버 | `Spring` `K8s` `Python` |
 
 ## Tech Stack
 

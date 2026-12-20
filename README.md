@@ -1,15 +1,29 @@
 <!-- Profile README — https://github.com/duddnr0719 -->
-<h1 align="center">Hi, I'm Youngwook Park (duddnr0719) 👋</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-light.svg" width="100%" alt="Youngwook Park (duddnr0719) — Medical Imaging AI · On-device LLM · GPU Infra">
+  </picture>
+</p>
 
 <p align="center">
-  <b>Medical Imaging AI · On-device LLM · GPU Infra</b><br>
   의료 영상에서 신뢰할 수 있는 신호를 찾고, 그 연구가 돌아가는 인프라까지 직접 만듭니다.
 </p>
 
 <p align="center">
   <a href="mailto:duddnr0719@sch.ac.kr"><img src="https://img.shields.io/badge/Email-duddnr0719%40sch.ac.kr-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://duddnr0719.github.io"><img src="https://img.shields.io/badge/Blog-duddnr0719.github.io-222222?style=flat-square" alt="Blog"></a>
-  <img src="https://img.shields.io/badge/Focus-Medical%20AI%20%2F%20Edge%20AI-0A66C2?style=flat-square" alt="Focus">
+  <a href="https://duddnr0719.github.io"><img src="https://img.shields.io/badge/Blog-duddnr0719.github.io-222222?style=flat-square&logo=hugo&logoColor=white" alt="Blog"></a>
+  <a href="https://doi.org/10.3390/jcm15239516"><img src="https://img.shields.io/badge/Paper-J.%20Clin.%20Med.%202026-0A66C2?style=flat-square&logo=doi&logoColor=white" alt="Paper"></a>
+  <a href="https://github.com/SCH-EC-LAB"><img src="https://img.shields.io/badge/Lab-SCH--EC--LAB-0d9488?style=flat-square&logo=github&logoColor=white" alt="Lab"></a>
+</p>
+
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#publications--awards">Publications</a> ·
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#github-stats">Stats</a>
 </p>
 
 ---
@@ -44,24 +58,59 @@
 
 ## Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Slurm-005EB8?style=flat-square&logo=linux&logoColor=white" alt="Slurm">
-</p>
+<table>
+  <tr>
+    <td><b>AI / ML</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+      <img src="https://img.shields.io/badge/Hugging%20Face%20TRL-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face TRL">
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph">
+      <img src="https://img.shields.io/badge/llama.cpp-555555?style=flat-square" alt="llama.cpp">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Edge / GPU</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA">
+      <img src="https://img.shields.io/badge/Jetson%20Orin%20NX-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Jetson Orin NX">
+      <img src="https://img.shields.io/badge/Slurm-005EB8?style=flat-square&logo=linux&logoColor=white" alt="Slurm">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infra</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend / Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+    </td>
+  </tr>
+</table>
 
 ## GitHub Stats
 
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=duddnr0719&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default" alt="GitHub stats">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duddnr0719&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top languages">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=duddnr0719&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;hide_rank=true&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=duddnr0719&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;hide_rank=true&amp;theme=default">
+    <img height="150" src="https://github-readme-stats.vercel.app/api?username=duddnr0719&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;hide_rank=true&amp;theme=default" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=duddnr0719&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=duddnr0719&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;theme=default">
+    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duddnr0719&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;theme=default" alt="Top languages">
+  </picture>
 </p>
 
 ---

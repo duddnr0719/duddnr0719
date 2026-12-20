@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:duddnr0719@sch.ac.kr"><img src="https://img.shields.io/badge/Email-duddnr0719%40sch.ac.kr-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:duddnr0719@gmail.com"><img src="https://img.shields.io/badge/Email-duddnr0719%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://duddnr0719.github.io"><img src="https://img.shields.io/badge/Blog-duddnr0719.github.io-222222?style=flat-square&logo=hugo&logoColor=white" alt="Blog"></a>
   <a href="https://doi.org/10.3390/jcm15239516"><img src="https://img.shields.io/badge/Paper-J.%20Clin.%20Med.%202026-0A66C2?style=flat-square&logo=doi&logoColor=white" alt="Paper"></a>
   <a href="https://github.com/SCH-EC-LAB"><img src="https://img.shields.io/badge/Lab-SCH--EC--LAB-0d9488?style=flat-square&logo=github&logoColor=white" alt="Lab"></a>
